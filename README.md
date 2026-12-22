@@ -10,10 +10,10 @@ I’m Azim. I design and build websites and online stores for Malaysian business
 
 <p>
 <a href="https://motionlab.digital" title="Open motionlab.digital"><img src="./assets/thumb-motionlab.webp?v=d01501a0" width="49%" alt="Motion Lab: the poster wall on the live site"></a>
-<a href="https://homlux.nurfitriazim.com" title="Open homlux.nurfitriazim.com"><img src="./assets/thumb-homlux.webp?v=650873b1" width="49%" alt="Homlux: the live homepage"></a>
+<a href="https://afrinakaliyath.com" title="Open afrinakaliyath.com"><img src="./assets/thumb-afrina.webp?v=8c9cc0dc" width="49%" alt="Afrina Kaliyath: the live homepage"></a>
 <br>
 <a href="https://motionlab.digital" title="Open motionlab.digital"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/caption-motionlab-dark.svg?v=9ee0012c"><source media="(prefers-color-scheme: light)" srcset="./assets/caption-motionlab-light.svg?v=7345ebc7"><img alt="Motion Lab: film agency site with a reel you drag and throw" src="./assets/caption-motionlab-dark.svg?v=9ee0012c" width="49%"></picture></a>
-<a href="https://homlux.nurfitriazim.com" title="Open homlux.nurfitriazim.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/caption-homlux-dark.svg?v=ee28cf3f"><source media="(prefers-color-scheme: light)" srcset="./assets/caption-homlux-light.svg?v=211877ca"><img alt="Homlux: scroll-driven homepage for an interior studio, design by Afdzal Design" src="./assets/caption-homlux-dark.svg?v=ee28cf3f" width="49%"></picture></a>
+<a href="https://afrinakaliyath.com" title="Open afrinakaliyath.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/caption-afrina-dark.svg?v=565b847c"><source media="(prefers-color-scheme: light)" srcset="./assets/caption-afrina-light.svg?v=ef30fe00"><img alt="Afrina Kaliyath: sewing classes, patterns and supplies store" src="./assets/caption-afrina-dark.svg?v=565b847c" width="49%"></picture></a>
 </p>
 <p>
 <a href="https://thstudio.site" title="Open thstudio.site"><img src="./assets/thumb-thstudio.webp?v=30705230" width="49%" alt="TH Studio: the projects grid on the live site"></a>

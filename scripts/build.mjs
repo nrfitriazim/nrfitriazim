@@ -50,7 +50,7 @@ const themes = {
 // dropped (26 Oct): four animated images made the page lag.
 const WORK = [
   ['motionlab', 'motionlab.digital', 'Motion Lab', 'Film agency site with a reel you drag and throw', 'Next.js   Framer Motion   GSAP   Lenis'],
-  ['homlux', 'homlux.nurfitriazim.com', 'Homlux', 'Scroll-driven homepage for an interior studio', 'Next.js   GSAP ScrollTrigger   Lenis   Design: Afdzal'],
+  ['afrina', 'afrinakaliyath.com', 'Afrina Kaliyath', 'Sewing classes, patterns and supplies store', 'WordPress   WooCommerce   Billplz FPX   PayPal'],
   ['thstudio', 'thstudio.site', 'TH Studio', 'Portfolio for an art director that scrolls sideways', 'Next.js   GSAP ScrollTrigger   Lenis'],
   ['brave', 'bravemy.com', 'Brave', 'Kids’ playwear store with its own checkout and admin', 'Next.js   Supabase   toyyibPay   GSAP'],
 ];
