@@ -138,10 +138,13 @@ const weeks = cal.weeks.map((w) => w.contributionDays);
 const days = weeks.flat();
 const total = cal.totalContributions;
 const activeDays = days.filter((d) => d.contributionCount > 0).length;
-// Current streak, GitHub-style: a today with nothing yet doesn't break it (the daily refresh
-// can run before the day's first commit).
-let streak = 0;
-for (const d of days.at(-1).contributionCount > 0 ? days : days.slice(0, -1)) streak = d.contributionCount > 0 ? streak + 1 : 0;
+// Best streak: the longest run of days in a row with a contribution, within the year shown.
+let bestStreak = 0;
+let run = 0;
+for (const d of days) {
+  run = d.contributionCount > 0 ? run + 1 : 0;
+  bestStreak = Math.max(bestStreak, run);
+}
 const months = [];
 for (const d of days) {
   const m = d.date.slice(0, 7);
@@ -230,7 +233,7 @@ function hero(t) {
   const stats = [
     [fmt(total), 'contributions'],
     [String(activeDays), 'active days'],
-    [String(streak), 'day streak'],
+    [String(bestStreak), 'best streak'],
     [fmt(bestMonth.n), `in ${MONTH_LONG[Number(bestMonth.m.slice(5)) - 1]}`],
   ];
   stats.forEach(([v, label], i) => {
