@@ -3,14 +3,10 @@
     "user": {
       "contributionsCollection": {
         "contributionCalendar": {
-          "totalContributions": 3744,
+          "totalContributions": 3777,
           "weeks": [
             {
               "contributionDays": [
-                {
-                  "date": "2025-12-29",
-                  "contributionCount": 0
-                },
                 {
                   "date": "2025-12-30",
                   "contributionCount": 0
@@ -1661,7 +1657,7 @@
                 },
                 {
                   "date": "2026-12-26",
-                  "contributionCount": 88
+                  "contributionCount": 97
                 }
               ]
             },
@@ -1669,11 +1665,15 @@
               "contributionDays": [
                 {
                   "date": "2026-12-27",
-                  "contributionCount": 0
+                  "contributionCount": 2
                 },
                 {
                   "date": "2026-12-28",
-                  "contributionCount": 0
+                  "contributionCount": 16
+                },
+                {
+                  "date": "2026-12-29",
+                  "contributionCount": 6
                 }
               ]
             }
