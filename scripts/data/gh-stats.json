@@ -3,14 +3,10 @@
     "user": {
       "contributionsCollection": {
         "contributionCalendar": {
-          "totalContributions": 3830,
+          "totalContributions": 3844,
           "weeks": [
             {
               "contributionDays": [
-                {
-                  "date": "2026-01-01",
-                  "contributionCount": 1
-                },
                 {
                   "date": "2026-01-02",
                   "contributionCount": 3
@@ -1669,11 +1665,15 @@
                 },
                 {
                   "date": "2026-12-30",
-                  "contributionCount": 11
+                  "contributionCount": 12
                 },
                 {
                   "date": "2026-12-31",
-                  "contributionCount": 4
+                  "contributionCount": 18
+                },
+                {
+                  "date": "2027-01-01",
+                  "contributionCount": 0
                 }
               ]
             }
